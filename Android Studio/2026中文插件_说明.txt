@@ -1,0 +1,1 @@
+解压localization-zh，将其复制粘贴到Android Studio安装目录下的plugins文件夹下，重启Android Studio
