@@ -1,0 +1,419 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/fanmingming/live/main/e.xml,https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml,https://epg.pw/xmltv/epg_CN.xml"
+
+# ===== 央视 =====
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" group-title="央视",CCTV-1 综合
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000231?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" group-title="央视",CCTV-2 财经
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000295
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" group-title="央视",CCTV-3 综艺
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000302?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" group-title="央视",CCTV-4 中文国际
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000342
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际 4K" group-title="央视",CCTV-4 中文国际 4K
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.204:5140
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际 央视网" group-title="央视",CCTV-4 中文国际 央视网
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000337
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K超高清" group-title="央视",CCTV-4K超高清
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000447?AuthInfo=xxx&userid=gf001&userid=gf001
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" group-title="央视",CCTV-5 体育
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000149
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" group-title="央视",CCTV-5+ 体育赛事
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000230
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" group-title="央视",CCTV-6 电影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000305
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" group-title="央视",CCTV-7 国防军事
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000212?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000307
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000294
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" group-title="央视",CCTV-10 科教
+rtsp://123.147.113.84:554/04000001/01000000004000000000000000000293?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" group-title="央视",CCTV-11 戏曲
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000389
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000218?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000387
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000291
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" group-title="央视",CCTV-15 音乐
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000216?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克" group-title="央视",CCTV-16 奥林匹克
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.82:5140
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克 4K" group-title="央视",CCTV-16 奥林匹克 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000448?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" group-title="央视",CCTV-17 农业农村
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000346
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" group-title="央视",CETV1
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000363
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" group-title="央视",CETV2
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.154:5140
+#EXTINF:-1 tvg-name="CETV4" group-title="央视",CETV4
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000427
+#EXTINF:-1 tvg-name="CETV早期教育" group-title="央视",CETV早期教育
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000400
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN" group-title="央视",CGTN
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000344
+#EXTINF:-1 tvg-name="中央新影中学生" group-title="央视",中央新影中学生
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000430
+
+# ===== 央视付费 =====
+#EXTINF:-1 tvg-name="CCTV-世界地理" group-title="央视付费",CCTV-世界地理
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000407
+#EXTINF:-1 tvg-name="CCTV-兵器科技" group-title="央视付费",CCTV-兵器科技
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000405
+#EXTINF:-1 tvg-name="CCTV-央视台球" group-title="央视付费",CCTV-央视台球
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000404
+#EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视付费",CCTV-央视文化精品
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000406
+#EXTINF:-1 tvg-name="CCTV-女性时尚" group-title="央视付费",CCTV-女性时尚
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000408
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视付费",CCTV-怀旧剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000401
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视付费",CCTV-第一剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000410
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视付费",CCTV-风云剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000409
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视付费",CCTV-风云足球
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000403
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视付费",CCTV-风云音乐
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000399
+#EXTINF:-1 tvg-name="CCTV-高尔夫·网球" group-title="央视付费",CCTV-高尔夫·网球
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000402
+
+# ===== 卫视 =====
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视",北京卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000229
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视 4K" group-title="卫视",北京卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000425
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视",天津卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000223
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视 4K" group-title="卫视",天津卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000449
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视",河北卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000341
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视",山西卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000179
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000180
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000260
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视 4K" group-title="卫视",辽宁卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000452
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视",吉林卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000187
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000227
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视",江苏卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000225
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视 4K" group-title="卫视",江苏卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000438
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视",浙江卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000224
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视 4K" group-title="卫视",浙江卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000437
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视",安徽卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000296
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视",江西卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000378
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视 4K" group-title="卫视",江西卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000450
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视",山东卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000261
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视 4K" group-title="卫视",山东卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000440
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视",河南卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000423
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视",湖北卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000222
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视",湖南卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000228
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视 4K" group-title="卫视",湖南卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000439
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视",广东卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000221
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视 4K" group-title="卫视",广东卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000432
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视",广西卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000191
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视",海南卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000385
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视",四川卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000377
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视 4K" group-title="卫视",四川卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000441
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视",贵州卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000340
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视 4K" group-title="卫视",贵州卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000453
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视",云南卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000208
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视",西藏卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000434
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视",陕西卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000189
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000429
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视",青海卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000182
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000194
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视",新疆卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000433
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视",深圳卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000226
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视 4K" group-title="卫视",深圳卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000431
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="卫视",三沙卫视
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.149:5140
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="卫视",延边卫视
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.155:5140
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="卫视",兵团卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000435
+#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" group-title="卫视",山东教育卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000428
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="卫视",东南卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000379
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视",东方卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000232
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="旅游卫视" group-title="卫视",旅游卫视
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.122:5140
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视 4K" group-title="卫视",东方卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000436
+
+# ===== 重庆 =====
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="重庆",重庆卫视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000365
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视 4K" group-title="重庆",重庆卫视 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000451
+#EXTINF:-1 tvg-name="大立" group-title="重庆",大立
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-name="重庆少儿" group-title="重庆",重庆少儿
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000374
+#EXTINF:-1 tvg-name="重庆影视剧" group-title="重庆",重庆影视剧
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000257?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="重庆文体娱乐" group-title="重庆",重庆文体娱乐
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000370
+#EXTINF:-1 tvg-name="重庆新农村" group-title="重庆",重庆新农村
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000376
+#EXTINF:-1 tvg-name="重庆新闻" group-title="重庆",重庆新闻
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000367
+#EXTINF:-1 tvg-name="重庆汽摩" group-title="重庆",重庆汽摩
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000371
+#EXTINF:-1 tvg-name="重庆社会与法" group-title="重庆",重庆社会与法
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000375
+#EXTINF:-1 tvg-name="重庆移动" group-title="重庆",重庆移动
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000446?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="重庆红叶" group-title="重庆",重庆红叶
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000373
+#EXTINF:-1 tvg-name="重庆红岩文化" group-title="重庆",重庆红岩文化
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000369
+#EXTINF:-1 tvg-name="铜梁综合" group-title="重庆",铜梁综合
+http://183.64.174.171:40123/ch1.m3u8
+
+# ===== 上海 =====
+#EXTINF:-1 tvg-name="上海教育" group-title="上海",上海教育
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.11:5140
+#EXTINF:-1 tvg-name="上海都市" group-title="上海",上海都市
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.2:5140
+#EXTINF:-1 tvg-name="东方影视" group-title="上海",东方影视
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.4:5140
+#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" group-title="上海",东方财经
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.65:5140
+#EXTINF:-1 tvg-name="东方都市" group-title="上海",东方都市
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.53:5140
+#EXTINF:-1 tvg-name="五星体育" group-title="上海",五星体育
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.58:5140
+#EXTINF:-1 tvg-name="哈哈炫动" group-title="上海",哈哈炫动
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.54:5140
+#EXTINF:-1 tvg-name="新闻综合" group-title="上海",新闻综合
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.189:5140
+#EXTINF:-1 tvg-name="第一财经" group-title="上海",第一财经
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.5:5140
+#EXTINF:-1 tvg-name="纪实人文" group-title="上海",纪实人文
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000275?AuthInfo=xxx&userid=
+
+# ===== SiTV 付费 =====
+#EXTINF:-1 tvg-id="乐游" tvg-name="乐游" group-title="SiTV 付费",乐游
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000419
+#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" group-title="SiTV 付费",动漫秀场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000413
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" group-title="SiTV 付费",法治天地
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000417
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" group-title="SiTV 付费",游戏风云
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000414
+#EXTINF:-1 tvg-name="生活时尚" group-title="SiTV 付费",生活时尚
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000415
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" group-title="SiTV 付费",都市剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000412
+#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" group-title="SiTV 付费",金色学堂
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000416
+
+# ===== BesTV 4K =====
+#EXTINF:-1 tvg-name="BesTV 4K动画" group-title="BesTV 4K",BesTV 4K动画
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.171:5140
+#EXTINF:-1 tvg-name="BesTV 4K电影" group-title="BesTV 4K",BesTV 4K电影
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.169:5140
+#EXTINF:-1 tvg-name="BesTV 4K记录" group-title="BesTV 4K",BesTV 4K记录
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.170:5140
+#EXTINF:-1 tvg-name="BesTV Live" group-title="BesTV 4K",BesTV Live
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.158:5140
+#EXTINF:-1 tvg-name="BesTV 电影介绍" group-title="BesTV 4K",BesTV 电影介绍
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.116:5140
+
+# ===== 华数 =====
+#EXTINF:-1 tvg-name="光影" group-title="华数",光影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000320
+#EXTINF:-1 tvg-name="军旅剧场" group-title="华数",军旅剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000335
+#EXTINF:-1 tvg-name="动作影院" group-title="华数",动作影院
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000312
+#EXTINF:-1 tvg-name="动画" group-title="华数",动画
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000324
+#EXTINF:-1 tvg-name="古装剧场" group-title="华数",古装剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000334
+#EXTINF:-1 tvg-name="台球" group-title="华数",台球
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000319?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="喜剧影院" group-title="华数",喜剧影院
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000313
+#EXTINF:-1 tvg-name="国学" group-title="华数",国学
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000327?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="城市剧场" group-title="华数",城市剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000336
+#EXTINF:-1 tvg-name="墨宝" group-title="华数",墨宝
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000321?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="好学生" group-title="华数",好学生
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000323?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="家庭影院" group-title="华数",家庭影院
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000311
+#EXTINF:-1 tvg-name="戏曲" group-title="华数",戏曲
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000326?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="星影" group-title="华数",星影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000310
+#EXTINF:-1 tvg-name="武侠剧" group-title="华数",武侠剧
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000314
+#EXTINF:-1 tvg-name="武术" group-title="华数",武术
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000317?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="爱生活" group-title="华数",爱生活
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000318?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="精选" group-title="华数",精选
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000330
+#EXTINF:-1 tvg-name="美人" group-title="华数",美人
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000331?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="美妆" group-title="华数",美妆
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000332?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="足球" group-title="华数",足球
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000315?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="鉴赏" group-title="华数",鉴赏
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000322?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="高网" group-title="华数",高网
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000316
+
+# ===== 影视剧场 =====
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="影视剧场",CHC动作电影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000392
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" group-title="影视剧场",CHC家庭影院
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000393
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" group-title="影视剧场",CHC影迷电影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000394
+#EXTINF:-1 tvg-id="求索频道" tvg-name="求索纪录" group-title="影视剧场",求索纪录
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000397
+#EXTINF:-1 tvg-id="精彩影视" tvg-name="湖北精彩影视" group-title="影视剧场",湖北精彩影视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000396?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="热播剧场" tvg-name="热播剧场" group-title="影视剧场",热播剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000155
+#EXTINF:-1 tvg-name="爱上4K" group-title="影视剧场",爱上4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000391?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-id="精彩影视" tvg-name="精彩影视" group-title="影视剧场",精彩影视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000396
+#EXTINF:-1 tvg-name="音乐剧场" group-title="影视剧场",音乐剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000333
+
+# ===== IPTV轮播 =====
+#EXTINF:-1 tvg-name="IPTV6+" group-title="IPTV轮播",IPTV6+
+rtsp://123.147.113.84:554/04000001/01000000004000000000000000000148?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="IPTV8+" group-title="IPTV轮播",IPTV8+
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000147
+#EXTINF:-1 tvg-name="IPTV导视" group-title="IPTV轮播",IPTV导视
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000345
+#EXTINF:-1 tvg-name="IPTV少儿动画" group-title="IPTV轮播",IPTV少儿动画
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000158
+#EXTINF:-1 tvg-name="IPTV春晚" group-title="IPTV轮播",IPTV春晚
+rtsp://123.147.113.84:554/04000001/01000000004000000000000000000150?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="IPTV法治" group-title="IPTV轮播",IPTV法治
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000152
+#EXTINF:-1 tvg-name="IPTV热播剧" group-title="IPTV轮播",IPTV热播剧
+rtsp://123.147.113.84:554/04000001/01000000004000000000000000000155?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="IPTV相声小品" group-title="IPTV轮播",IPTV相声小品
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000151
+#EXTINF:-1 tvg-name="IPTV经典电影" group-title="IPTV轮播",IPTV经典电影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000156
+#EXTINF:-1 tvg-name="IPTV谍战剧场" group-title="IPTV轮播",IPTV谍战剧场
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000154
+#EXTINF:-1 tvg-name="IPTV野外" group-title="IPTV轮播",IPTV野外
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000153?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="IPTV魅力时尚" group-title="IPTV轮播",IPTV魅力时尚
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000157
+#EXTINF:-1 tvg-name="爱电影" group-title="IPTV轮播",爱电影
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000148
+#EXTINF:-1 tvg-name="爱综艺" group-title="IPTV轮播",爱综艺
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000150?AuthInfo=xxx&userid=
+
+# ===== 少儿 =====
+#EXTINF:-1 tvg-name="优优宝贝" group-title="少儿",优优宝贝
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000424
+#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="北京KAKU少儿" group-title="少儿",北京KAKU少儿
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000159
+#EXTINF:-1 tvg-name="广东嘉佳卡通" group-title="少儿",广东嘉佳卡通
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000386
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="湖南金鹰卡通" group-title="少儿",湖南金鹰卡通
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000162
+
+# ===== 购物 =====
+#EXTINF:-1 tvg-name="东方购物" group-title="购物",东方购物
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.10:5140
+#EXTINF:-1 tvg-name="东方购物1" group-title="购物",东方购物1
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.61:5140
+#EXTINF:-1 tvg-name="央广购物" group-title="购物",央广购物
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.15:5140
+#EXTINF:-1 tvg-name="家有购物" group-title="购物",家有购物
+rtsp://123.147.113.84:554/04000001/01000000004000000000000000000383?AuthInfo=xxx&userid=
+#EXTINF:-1 tvg-name="重庆时尚购物" group-title="购物",重庆时尚购物
+rtsp://123.147.113.84:554/04000001/01000000004000000000000000000366?AuthInfo=xxx&userid=
+
+# ===== 广播 =====
+#EXTINF:-1 tvg-name="中国之声" group-title="广播",中国之声
+https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
+#EXTINF:-1 tvg-name="北京交通广播" group-title="广播",北京交通广播
+http://satellitepull.cnr.cn/live/wx32jscjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="音乐之声" group-title="广播",音乐之声
+http://live.xmcdn.com/live/1205/64.m3u8
+
+# ===== 港澳台 =====
+#EXTINF:-1 tvg-name="人間衛視" group-title="港澳台",人間衛視
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+
+# ===== 其他 =====
+#EXTINF:-1 tvg-id="中国交通" tvg-name="中国交通" group-title="其他",中国交通
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000420
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="军事" group-title="其他",军事
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000328
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="其他",凤凰中文
+http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="其他",凤凰资讯
+http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
+#EXTINF:-1 tvg-name="多彩文体 4K" group-title="其他",多彩文体 4K
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000411
+#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" group-title="其他",家庭理财
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.157:5140
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="湖南快乐垂钓" group-title="其他",湖南快乐垂钓
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000382
+#EXTINF:-1 tvg-name="电视剧" group-title="其他",电视剧
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzUwNDk2NSZ1dWlkPTM1OGIwYjBjMWM0ZTQ2MjhiMWJiYTBhMzMyOTJmYTIwJnM9NzdiNzA0NGI5NTJhYzEyZGVlNGUzMDk2YWM3ODJlMGYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="解密" group-title="其他",解密
+rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000329
+#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" group-title="其他",财富天下
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.41:5140
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="其他",金鹰纪实
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.104:5140
