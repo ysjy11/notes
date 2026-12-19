@@ -23,7 +23,7 @@ CCTV-4 中文国际,rtsp://123.147.112.17:8089/04000001/010000000040000000000000
 CCTV-4 中文国际,rtsp://123.147.113.84:554/04000001/01000000004000000000000000000342?AuthInfo=xxx&userid=
 CCTV-4 中文国际,http://shenhua.asuscomm.com:8888/rtp/233.18.204.70:5140
 CCTV-4 中文国际,http://shenhua.asuscomm.com:8888/rtp/233.18.204.23:5140
-CCTV-4 中文国际 4K,http://shenhua.asuscomm.com:8888/rtp/233.18.204.204:5140
+CCTV-4K超高清,http://shenhua.asuscomm.com:8888/rtp/233.18.204.204:5140
 CCTV-4 中文国际 4K,http://shenhua.asuscomm.com:8888/rtp/233.18.204.188:5140
 CCTV-4 中文国际 央视网,rtsp://123.147.112.17:8089/04000001/01000000004000000000000000000337
 CCTV-4 中文国际 央视网,rtsp://123.147.113.84:554/04000001/01000000004000000000000000000337?AuthInfo=xxx&userid=
